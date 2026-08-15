@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+fe/node_modules/
+be/node_modules/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+fe/.env
+be/.env
+
+# Build
+dist/
+fe/dist/
+be/dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
